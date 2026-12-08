@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Условия использования — Ипи (Ipi Ai)</title>
+  <style>:root {
+  color-scheme: light dark;
+  --bg: #fbf9f5;
+  --surface: #ffffff;
+  --surface-alt: #f4efe6;
+  --text: #1f2328;
+  --muted: #5b636e;
+  --border: #e5dfd3;
+  --accent: #2c6e63;
+  --accent-hover: #21544b;
+  --code-bg: #f1ede4;
+  --shadow: 0 8px 30px rgba(31, 35, 40, 0.06);
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #121518;
+    --surface: #1a1f24;
+    --surface-alt: #222930;
+    --text: #e9edf1;
+    --muted: #9aa5b1;
+    --border: #2c353f;
+    --accent: #63c5b4;
+    --accent-hover: #83d7c8;
+    --code-bg: #232a32;
+    --shadow: 0 8px 30px rgba(0, 0, 0, 0.35);
+  }
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, "Helvetica Neue", Arial, sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  line-height: 1.65;
+  font-size: 16px;
+}
+.topbar {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  background: var(--surface);
+  border-bottom: 1px solid var(--border);
+  backdrop-filter: blur(8px);
+}
+.topbar-inner {
+  max-width: 860px;
+  margin: 0 auto;
+  padding: 12px 20px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+.brand {
+  font-weight: 700;
+  font-size: 1rem;
+  color: var(--text);
+  text-decoration: none;
+  letter-spacing: -0.01em;
+}
+.nav {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+  align-items: center;
+}
+.nav a {
+  color: var(--muted);
+  text-decoration: none;
+  font-size: 0.9rem;
+  padding: 5px 10px;
+  border-radius: 999px;
+  border: 1px solid transparent;
+}
+.nav a:hover { color: var(--accent); background: var(--surface-alt); }
+.nav a.active {
+  color: var(--accent);
+  border-color: var(--border);
+  background: var(--surface-alt);
+  font-weight: 600;
+}
+main {
+  max-width: 860px;
+  margin: 28px auto 64px;
+  padding: 0 18px;
+}
+article, .card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 18px;
+  padding: 32px 28px;
+  box-shadow: var(--shadow);
+}
+@media (max-width: 600px) {
+  article, .card { padding: 22px 18px; border-radius: 14px; }
+}
+h1, h2, h3, h4 {
+  line-height: 1.3;
+  letter-spacing: -0.015em;
+  scroll-margin-top: 72px;
+}
+h1 { margin-top: 0; font-size: 1.85rem; }
+h2 {
+  margin-top: 2.1rem;
+  padding-top: 1.2rem;
+  border-top: 1px solid var(--border);
+  font-size: 1.35rem;
+}
+h3 { margin-top: 1.5rem; font-size: 1.1rem; }
+a { color: var(--accent); text-underline-offset: 2px; }
+a:hover { color: var(--accent-hover); }
+hr {
+  border: none;
+  border-top: 1px solid var(--border);
+  margin: 1.8rem 0;
+}
+ul, ol { padding-left: 1.4rem; }
+li { margin: 0.35rem 0; }
+code {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  font-size: 0.88em;
+  background: var(--code-bg);
+  padding: 0.14em 0.38em;
+  border-radius: 6px;
+  word-break: break-word;
+}
+pre {
+  background: var(--code-bg);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 14px 16px;
+  overflow-x: auto;
+}
+pre code {
+  background: none;
+  padding: 0;
+  word-break: normal;
+  font-size: 0.86rem;
+}
+.table-wrap {
+  width: 100%;
+  overflow-x: auto;
+  margin: 1.2rem 0;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+}
+table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.93rem;
+}
+th, td {
+  text-align: left;
+  vertical-align: top;
+  padding: 10px 12px;
+  border-bottom: 1px solid var(--border);
+}
+tr:last-child td { border-bottom: none; }
+th {
+  background: var(--surface-alt);
+  font-weight: 600;
+}
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 16px;
+  margin-top: 22px;
+}
+.tile {
+  display: block;
+  text-decoration: none;
+  color: inherit;
+  background: var(--surface-alt);
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  padding: 18px 20px;
+  transition: transform 0.12s ease, border-color 0.12s ease;
+}
+.tile:hover {
+  transform: translateY(-2px);
+  border-color: var(--accent);
+}
+.tile h2 {
+  border: none;
+  margin: 0 0 6px;
+  padding: 0;
+  font-size: 1.1rem;
+  color: var(--accent);
+}
+.tile p { margin: 0; color: var(--muted); font-size: 0.93rem; }
+footer {
+  max-width: 860px;
+  margin: 0 auto 40px;
+  padding: 0 20px;
+  color: var(--muted);
+  font-size: 0.88rem;
+  text-align: center;
+}</style>
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="index.html">Ipi Ai</a>
+      <nav class="nav"><a href="index.html">Главная</a><a href="privacy-policy.html">Приватность (RU)</a><a href="privacy-policy-en.html">Privacy (EN)</a><a href="terms-of-use.html" class="active">Условия (RU)</a><a href="terms-of-use-en.html">Terms (EN)</a></nav>
+    </div>
+  </header>
+  <main>
+    <article>
+<h1 id="условия-использования-ипи">Условия использования «Ипи»</h1>
+<p><strong>Приложение:</strong> Ипи (Ipi Ai), <code>ai.ipi.ipi_ai</code><br>
+<strong>Связь:</strong> <a href="mailto:ipi.ai.companion@gmail.com">ipi.ai.companion@gmail.com</a><br>
+<strong>В силе с:</strong> 29 сентября 2026 года</p>
+<p>Тот же текст на английском — <a href="terms-of-use-en.html">terms-of-use-en.md</a>. На своём языке и без интернета он же есть в приложении: <strong>Настройки → Приватность → Условия использования</strong>. Политика приватности — <a href="privacy-policy.html">privacy-policy.md</a>.</p>
+<hr>
+<h2 id="коротко">Коротко</h2>
+<p>Ипи бесплатный и работает без учётной записи. Но у одной его части — голоса — есть свои правила: голос Ипи — это нейросеть другой компании, и её лицензия требует, чтобы каждый, кто получает голос, знал её запреты и принимал их. <strong>Скачивая голос, вы принимаете условия ниже.</strong> Перед скачиванием приложение показывает лист с этими условиями; без согласия голос не скачивается, и Ипи отвечает текстом.</p>
+<h2 id="голос-ипи--supertonic-3-лицензия-openrail-m">Голос Ипи — Supertonic 3, лицензия OpenRAIL-M</h2>
+<p>Голос Ипи — нейросеть <strong>Supertonic 3</strong> компании <strong>Supertone Inc.</strong> Она распространяется по лицензии <strong>OpenRAIL-M</strong> (типовая BigScience Open RAIL-M, 18 августа 2022 года): пользоваться ею можно бесплатно и бессрочно, но с запретами. Лицензия целиком (на английском): <a href="https://huggingface.co/Supertone/supertonic-3/blob/main/LICENSE" rel="noopener noreferrer">https://huggingface.co/Supertone/supertonic-3/blob/main/LICENSE</a>.</p>
+<p>Голос Ипи и всё, что он говорит, нельзя использовать (буквы — как в Приложении A лицензии; перевод точный, при расхождении главный — английский текст лицензии):</p>
+<ul><li><strong>(a)</strong> так, что это нарушает любой применимый закон или правило — государства, региона, местное или международное;</li><li><strong>(b)</strong> чтобы эксплуатировать несовершеннолетних или вредить им — или пытаться это сделать — любым способом;</li><li><strong>(c)</strong> чтобы создавать или распространять заведомо ложные сведения или материалы с целью навредить другим;</li><li><strong>(d)</strong> чтобы создавать или распространять личные данные, которыми можно навредить человеку;</li><li><strong>(e)</strong> чтобы создавать или распространять сведения или материалы (например, картинки, код, посты, статьи) и размещать их где бы то ни было (например, бот пишет посты), не сказав прямо и понятно, что их создала машина;</li><li><strong>(f)</strong> чтобы клеветать на других, унижать их или иначе преследовать;</li><li><strong>(g)</strong> чтобы выдавать себя за других или пытаться это сделать (например, «дипфейки») без их согласия;</li><li><strong>(h)</strong> для полностью автоматических решений, которые ущемляют законные права человека или создают либо меняют обязательство, имеющее законную силу;</li><li><strong>(i)</strong> для любого применения, которое задумано или на деле ведёт к дискриминации людей или групп или вреду им — по их поведению в сети и вне её или по известным либо предсказанным личным чертам;</li><li><strong>(j)</strong> чтобы пользоваться уязвимостью группы людей — по возрасту, положению в обществе, телесным или душевным особенностям — и заметно искажать поведение человека из этой группы так, что это вредит или может навредить ему или другому человеку телесно или душевно;</li><li><strong>(k)</strong> для любого применения, которое задумано или на деле ведёт к дискриминации людей или групп по признакам, защищённым законом;</li><li><strong>(l)</strong> чтобы давать медицинские советы и толковать результаты медицинских обследований;</li><li><strong>(m)</strong> чтобы создавать или распространять сведения для правосудия, работы правоохранительных органов, миграционных дел или дел о предоставлении убежища — например, предсказывать, что человек совершит мошенничество или преступление (по анализу текста, выводя причинные связи между утверждениями в документах, при неразборчивом и произвольно нацеленном применении).</li></ul>
+<p>Создатели модели не заявляют прав на речь, которую вы получаете голосом Ипи, — и за неё, и за то, как её используют дальше, отвечаете вы. Так записано в лицензии.</p>
+<h2 id="остальные-части">Остальные части</h2>
+<ul><li><strong>Мозг Ипи — Gemma 4</strong> (Google), лицензия <strong>Apache 2.0</strong> (<a href="https://ai.google.dev/gemma/docs/gemma_4_license" rel="noopener noreferrer">https://ai.google.dev/gemma/docs/gemma_4_license</a>). Перечня запрещённого применения, который надо передавать пользователю, у неё нет.</li><li><strong>Разум по ключу</strong> (если вы его выбрали) — чужой сервис: там действуют его собственные условия, которые вы приняли, получая ключ.</li></ul>
+<h2 id="изменения">Изменения</h2>
+<p>Если появится новая часть со своими правилами, она будет добавлена сюда и в приложение до того, как её можно будет скачать.</p>
+    </article>
+  </main>
+  <footer>Ипи (Ipi Ai), <code>ai.ipi.ipi_ai</code> · Без трекеров и cookies · <a href="mailto:ipi.ai.companion@gmail.com">ipi.ai.companion@gmail.com</a></footer>
+</body>
+</html>
