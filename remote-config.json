@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "revision": 2,
-  "updatedAt": "2026-12-08",
+  "revision": 3,
+  "updatedAt": "2026-12-13",
   "ttlHours": 24,
   "links": {
     "privacyPolicyRu": "https://ernyzed-cyber.github.io/ipi-ai-site/privacy-policy.html",
@@ -150,5 +150,9 @@
       "groq": "whisper-large-v3-turbo",
       "openai": "whisper-1"
     }
+  },
+  "community": {
+    "telegramChannel": "https://t.me/ipiai_news",
+    "telegramGroup": "https://t.me/ipiai_chat"
   }
 }
