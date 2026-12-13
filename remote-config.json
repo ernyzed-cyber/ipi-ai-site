@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "revision": 4,
-  "updatedAt": "2026-12-13",
+  "revision": 5,
+  "updatedAt": "2026-12-14",
   "ttlHours": 24,
   "links": {
     "privacyPolicyRu": "https://ernyzed-cyber.github.io/ipi-ai-site/privacy-policy.html",
@@ -157,6 +157,7 @@
   },
   "community": {
     "telegramChannel": "https://t.me/ipiai_news",
-    "telegramGroup": "https://t.me/ipiai_chat"
+    "telegramGroup": "https://t.me/ipiai_chat",
+    "discordInvite": "https://discord.gg/XFh4pAtmhu"
   }
 }
