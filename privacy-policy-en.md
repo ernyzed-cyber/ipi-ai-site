@@ -2,9 +2,11 @@
 
 **App:** Ipi (Ipi Ai), `ai.ipi.ipi_ai`
 **Contact:** ipi.ai.companion@gmail.com
-**Effective:** 7 December 2026
+**Effective:** 12 December 2026
 
-The same text in Russian — [privacy-policy.md](privacy-policy.md). A short
+The same text in other languages: [Русский](privacy-policy.md) ·
+[Deutsch](privacy-policy-de.md) · [Español](privacy-policy-es.md) ·
+[Français](privacy-policy-fr.md) · [Português (Brasil)](privacy-policy-pt.md). A short
 version, in the user's own language, also lives inside the app:
 **Settings → Privacy**. It opens without an internet connection, like
 everything else here.
@@ -59,13 +61,30 @@ and it carries only what the answer needs:
 Your name, Ipi's memory, your profile and the surrounding messages are
 **not** part of those requests. We add no device identifier of any kind.
 
-In addition, while the internet switch is on, the app may perform a plain
-read-only GET request at most once every 24 hours to fetch its public catalog
-of provider key-page links, model lists, and regional hints
-(`raw.githubusercontent.com`, mirror `ernyzed-cyber.github.io`). Zero personal
-data, API keys, cookies, or device identifiers are transmitted, and API server
-endpoints (`baseUrl`) are never altered remotely. When the internet switch is
-off, even this read-only check does not run.
+### Metadata catalog and app news (`remote-config.json`)
+
+While the internet switch is on, the app performs a plain anonymous read-only
+GET request at most once every 12–24 hours (or when you explicitly tap "Check
+for updates") to its public static JSON file on GitHub Pages
+(`ernyzed-cyber.github.io`, mirror `raw.githubusercontent.com`):
+
+- cloud AI provider model lists, key-page URLs, and regional availability hints;
+- links to official Ipi Ai community spaces (Telegram, Discord; and VK outside
+  Google Play builds);
+- app update notices and important Ipi Ai announcements.
+
+Zero cookies, API keys, usernames, or device identifiers are transmitted in
+this request, and API server endpoints (`baseUrl`) are never altered remotely.
+When the internet switch is off, this request does not run at all. Community
+news and hints can also be switched off separately in the app settings.
+
+### Worlds, scenes, cards and dialog fragments
+
+Roleplay **Worlds**, **Scenes**, exported `.ipishare` files, PNG character
+cards, and **Dialog Fragments** are created and stored **locally on your
+device**. The app never uploads them automatically — they leave your device
+only when you explicitly tap "Share" and pick a messenger or another app
+(after which that service's own rules apply).
 
 ## Who can see those requests
 
@@ -85,14 +104,15 @@ Their rules are their own:
 | Europe PMC | scientific articles | `www.ebi.ac.uk` |
 | Publisher feeds (RSS/Atom) | news | the publishers' own addresses, for the topics you enabled |
 | Telegram: bot interface | your own bot, optional | `api.telegram.org`, `t.me` |
-| Discord: bot interface | your own bot, optional | `discord.com`, `gateway.discord.gg`, `cdn.discordapp.com`, `media.discordapp.net` |
-| VK (VKontakte): community interface | your own community bot, optional | `api.vk.ru`, `vk.ru`, `vk.com`, `userapi.com`, `vkuserphoto.ru` |
+| Discord: bot interface | your own bot, optional; official community server (only on user tap) | `discord.com`, `discord.gg`, `gateway.discord.gg`, `cdn.discordapp.com`, `media.discordapp.net` |
+| VK (VKontakte): community interface | your own community bot, optional (disabled in Google Play builds) | `api.vk.ru`, `vk.ru`, `vk.com`, `userapi.com`, `vkuserphoto.ru` |
 | Ipi's brain: the Gemma model file | downloaded once | `huggingface.co`, `hf-mirror.com` |
 | "Ipi can" videos on the facet trail | downloaded when you press "Download the video", each one once (about 2 MB); only the file request itself reaches the server | `huggingface.co`, `hf-mirror.com` |
 | Hearing: Vosk models | downloaded on request | `alphacephei.com` |
 | Voice: sherpa-onnx models | downloaded on request | `github.com` |
 | The mind by key (if you chose it and gave consent) | the conversation itself, context, attachments and memory (plus your picture prompt when you press "Draw") | `api.anthropic.com`, `api.openai.com`, `generativelanguage.googleapis.com`, `api.x.ai`, `api.deepseek.com`, `api.mistral.ai`, `api.groq.com`, `api.z.ai`, `oai.endpoints.kepler.ai.cloud.ovh.net`, `opencode.ai`, `api.cerebras.ai`, `integrate.api.nvidia.com`, `openrouter.ai`; the pages where keys are issued — `console.anthropic.com`, `platform.claude.com`, `platform.openai.com`, `aistudio.google.com`, `console.x.ai`, `platform.deepseek.com`, `console.mistral.ai`, `console.groq.com`, `z.ai`, `endpoints.ai.cloud.ovh.net`, `cloud.cerebras.ai`, `build.nvidia.com` |
-| Ipi links & models catalog (read-only) | updates public key-page links, model lists and regional hints up to once every 24 hours, only while the internet switch is on; zero personal data, keys or device identifiers are sent | `raw.githubusercontent.com`, `ernyzed-cyber.github.io` |
+| Ipi metadata & news catalog (read-only) | updates public key-page links, model lists, official community links and app update notices up to once every 12–24 hours, only while the internet switch is on; zero personal data, keys, cookies or device identifiers are sent | `raw.githubusercontent.com`, `ernyzed-cyber.github.io` |
+| App stores (only when you tap "Update") | opens the official Ipi Ai page in your build's store | `play.google.com` (Google Play), `rustore.ru` / `www.rustore.ru` (RuStore) |
 | MCP tools (if you connected any) | the data of a call you allowed; with a browser sign-in — the app registration and the access-token exchange | presets — `mcp.context7.com`, `mcp.deepwiki.com`, `api.githubcopilot.com`, `mcp.notion.com`; any others — the ones you entered yourself |
 
 Their terms differ and all of them are open: Open-Meteo is CC-BY 4.0,

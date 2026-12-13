@@ -1,11 +1,15 @@
 {
   "schemaVersion": 1,
-  "revision": 3,
+  "revision": 4,
   "updatedAt": "2026-12-13",
   "ttlHours": 24,
   "links": {
     "privacyPolicyRu": "https://ernyzed-cyber.github.io/ipi-ai-site/privacy-policy.html",
-    "privacyPolicyEn": "https://ernyzed-cyber.github.io/ipi-ai-site/privacy-policy-en.html"
+    "privacyPolicyEn": "https://ernyzed-cyber.github.io/ipi-ai-site/privacy-policy-en.html",
+    "privacyPolicyDe": "https://ernyzed-cyber.github.io/ipi-ai-site/privacy-policy-de.html",
+    "privacyPolicyEs": "https://ernyzed-cyber.github.io/ipi-ai-site/privacy-policy-es.html",
+    "privacyPolicyFr": "https://ernyzed-cyber.github.io/ipi-ai-site/privacy-policy-fr.html",
+    "privacyPolicyPt": "https://ernyzed-cyber.github.io/ipi-ai-site/privacy-policy-pt.html"
   },
   "vendors": {
     "zai": {

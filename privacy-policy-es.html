@@ -1,0 +1,373 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Política de privacidad — Ipi Ai</title>
+  <style>:root {
+  color-scheme: light dark;
+  --bg: #fbf9f5;
+  --surface: #ffffff;
+  --surface-alt: #f4efe6;
+  --text: #1f2328;
+  --muted: #5b636e;
+  --border: #e5dfd3;
+  --accent: #2c6e63;
+  --accent-hover: #21544b;
+  --code-bg: #f1ede4;
+  --shadow: 0 8px 30px rgba(31, 35, 40, 0.06);
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #121518;
+    --surface: #1a1f24;
+    --surface-alt: #222930;
+    --text: #e9edf1;
+    --muted: #9aa5b1;
+    --border: #2c353f;
+    --accent: #63c5b4;
+    --accent-hover: #83d7c8;
+    --code-bg: #232a32;
+    --shadow: 0 8px 30px rgba(0, 0, 0, 0.35);
+  }
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, "Helvetica Neue", Arial, sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  line-height: 1.65;
+  font-size: 16px;
+}
+.topbar {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  background: var(--surface);
+  border-bottom: 1px solid var(--border);
+  backdrop-filter: blur(8px);
+}
+.topbar-inner {
+  max-width: 860px;
+  margin: 0 auto;
+  padding: 12px 20px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+.brand {
+  font-weight: 700;
+  font-size: 1rem;
+  color: var(--text);
+  text-decoration: none;
+  letter-spacing: -0.01em;
+}
+.nav {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+  align-items: center;
+}
+.nav a {
+  color: var(--muted);
+  text-decoration: none;
+  font-size: 0.9rem;
+  padding: 5px 10px;
+  border-radius: 999px;
+  border: 1px solid transparent;
+}
+.nav a:hover { color: var(--accent); background: var(--surface-alt); }
+.nav a.active {
+  color: var(--accent);
+  border-color: var(--border);
+  background: var(--surface-alt);
+  font-weight: 600;
+}
+main {
+  max-width: 860px;
+  margin: 28px auto 64px;
+  padding: 0 18px;
+}
+article, .card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 18px;
+  padding: 32px 28px;
+  box-shadow: var(--shadow);
+}
+@media (max-width: 600px) {
+  article, .card { padding: 22px 18px; border-radius: 14px; }
+}
+h1, h2, h3, h4 {
+  line-height: 1.3;
+  letter-spacing: -0.015em;
+  scroll-margin-top: 72px;
+}
+h1 { margin-top: 0; font-size: 1.85rem; }
+h2 {
+  margin-top: 2.1rem;
+  padding-top: 1.2rem;
+  border-top: 1px solid var(--border);
+  font-size: 1.35rem;
+}
+h3 { margin-top: 1.5rem; font-size: 1.1rem; }
+a { color: var(--accent); text-underline-offset: 2px; }
+a:hover { color: var(--accent-hover); }
+hr {
+  border: none;
+  border-top: 1px solid var(--border);
+  margin: 1.8rem 0;
+}
+ul, ol { padding-left: 1.4rem; }
+li { margin: 0.35rem 0; }
+code {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  font-size: 0.88em;
+  background: var(--code-bg);
+  padding: 0.14em 0.38em;
+  border-radius: 6px;
+  word-break: break-word;
+}
+pre {
+  background: var(--code-bg);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 14px 16px;
+  overflow-x: auto;
+}
+pre code {
+  background: none;
+  padding: 0;
+  word-break: normal;
+  font-size: 0.86rem;
+}
+.table-wrap {
+  width: 100%;
+  overflow-x: auto;
+  margin: 1.2rem 0;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+}
+table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.93rem;
+}
+th, td {
+  text-align: left;
+  vertical-align: top;
+  padding: 10px 12px;
+  border-bottom: 1px solid var(--border);
+}
+tr:last-child td { border-bottom: none; }
+th {
+  background: var(--surface-alt);
+  font-weight: 600;
+}
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 16px;
+  margin-top: 22px;
+}
+.tile {
+  display: block;
+  text-decoration: none;
+  color: inherit;
+  background: var(--surface-alt);
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  padding: 18px 20px;
+  transition: transform 0.12s ease, border-color 0.12s ease;
+}
+.tile:hover {
+  transform: translateY(-2px);
+  border-color: var(--accent);
+}
+.tile h2 {
+  border: none;
+  margin: 0 0 6px;
+  padding: 0;
+  font-size: 1.1rem;
+  color: var(--accent);
+}
+.tile p { margin: 0; color: var(--muted); font-size: 0.93rem; }
+footer {
+  max-width: 860px;
+  margin: 0 auto 40px;
+  padding: 0 20px;
+  color: var(--muted);
+  font-size: 0.88rem;
+  text-align: center;
+}</style>
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="index.html">Ipi Ai</a>
+      <nav class="nav"><a href="index.html">Ipi Ai</a><a href="privacy-policy.html">RU</a><a href="privacy-policy-en.html">EN</a><a href="privacy-policy-de.html">DE</a><a href="privacy-policy-es.html" class="active">ES</a><a href="privacy-policy-fr.html">FR</a><a href="privacy-policy-pt.html">PT</a><a href="terms-of-use.html">Условия (RU)</a><a href="terms-of-use-en.html">Terms (EN)</a></nav>
+    </div>
+  </header>
+  <main>
+    <article>
+<h1>Política de privacidad — Ipi</h1>
+<p><strong>Aplicación:</strong> Ipi (Ipi Ai), <code>ai.ipi.ipi_ai</code> <strong>Contacto:</strong> ipi.ai.companion@gmail.com <strong>Vigente desde:</strong> 12 de diciembre de 2026</p>
+<p>Este mismo texto en otros idiomas: Русский · English · Deutsch · Français · Português (Brasil). Una versión resumida en tu propio idioma también vive dentro de la app: <strong>Ajustes → Privacidad</strong>. Se abre sin conexión a internet, como todo lo demás.</p>
+<hr>
+<h2>En resumen</h2>
+<p>Ipi es un compañero que vive en tu teléfono. La red neuronal, la memoria, las conversaciones, los libros y tu perfil permanecen en el dispositivo. No tenemos servidor propio, no creamos ninguna cuenta para ti y no hay ningún lugar al que enviar tus conversaciones.</p>
+<p><strong>Hay una sola excepción, y la activas tú mismo.</strong> En los ajustes puedes elegir dónde vive la mente de Ipi: en el teléfono (por defecto) o <strong>«por clave»</strong> — una red neuronal externa a través de internet. Ese segundo camino funciona de forma distinta en materia de privacidad y tiene su propia sección más abajo: La mente por clave. Mientras esté elegida la mente en el teléfono, todo lo escrito aquí se cumple sin reservas.</p>
+<p><strong>No</strong> recopilamos, almacenamos ni compartimos:</p>
+<ul>
+<li>tus conversaciones con Ipi, chats de rol o lectura compartida;</li>
+<li>lo que Ipi recuerda sobre ti ni tu tarjeta «Sobre ti»;</li>
+<li>grabaciones de voz ni el texto producido por el reconocimiento de voz;</li>
+<li>fotos y archivos que adjuntas;</li>
+<li>tu número de teléfono, correo electrónico, contactos ni la agenda de Ipi;</li>
+<li>tu <strong>ubicación</strong> — la aplicación nunca la solicita.</li>
+</ul>
+<hr>
+<h2>Qué sale del dispositivo y cuándo</h2>
+<p>Internet es un <strong>interruptor aparte</strong> (Ajustes → Internet) que un adulto puede proteger opcionalmente con un <strong>código parental de cuatro dígitos</strong> (Ajustes → Privacidad). Mientras esté apagado, no sale absolutamente nada.</p>
+<p>Cuando está encendido, una petición sale <strong>solo cuando pides algo</strong>, y lleva únicamente lo necesario para responder:</p>
+<div class="table-wrap"><table><thead><tr><th>Qué hiciste</th><th>Qué sale</th><th>Adónde</th></tr></thead><tbody>
+<tr><td>preguntaste el tiempo</td><td>el nombre de la ciudad; si Open-Meteo no responde — las coordenadas de esa ciudad (no las tuyas)</td><td>Open-Meteo; si no responde — MET Norway</td></tr>
+<tr><td>hiciste una consulta informativa</td><td>el término consultado</td><td>Wikipedia, Wikidata</td></tr>
+<tr><td>pediste un tipo de cambio</td><td>nada más que la propia consulta del tipo de cambio</td><td>CBR (Banco Central de Rusia), CoinGecko</td></tr>
+<tr><td>pediste noticias</td><td>nada más que la lectura del feed</td><td>los feeds de los propios medios</td></tr>
+<tr><td>diste un enlace</td><td>ese enlace</td><td>el sitio que indicaste</td></tr>
+<tr><td>pediste una imagen</td><td>la palabra de búsqueda</td><td>Wikimedia Commons</td></tr>
+<tr><td>preguntaste sobre ciencia</td><td>la palabra de búsqueda</td><td>Europe PMC</td></tr>
+</tbody></table></div>
+<p>Tu nombre, la memoria de Ipi, tu perfil y los mensajes vecinos <strong>no</strong> forman parte de esas peticiones. No añadimos ningún identificador de dispositivo.</p>
+<h3>Catálogo de metadatos y avisos de la app (<code>remote-config.json</code>)</h3>
+<p>Con el interruptor de internet activado, la aplicación realiza una petición GET anónima de solo lectura como máximo una vez cada 12–24 horas (o cuando pulsas manualmente «Buscar actualizaciones») a su archivo JSON estático público en GitHub Pages (<code>ernyzed-cyber.github.io</code>, espejo <code>raw.githubusercontent.com</code>):</p>
+<ul>
+<li>listas de modelos de proveedores de IA en la nube, enlaces a páginas de claves y avisos regionales;</li>
+<li>enlaces a las comunidades oficiales de Ipi Ai (Telegram, Discord; y VK fuera de las compilaciones de Google Play);</li>
+<li>avisos de nuevas versiones de la app y anuncios importantes de Ipi Ai.</li>
+</ul>
+<p>En esta petición <strong>no se envían cookies, claves API, nombres de usuario ni identificadores de dispositivo</strong>, y las direcciones de servidores API (<code>baseUrl</code>) nunca se modifican de forma remota. Si el interruptor de internet está apagado, esta petición no se ejecuta en absoluto. Las novedades y sugerencias de la comunidad también se pueden desactivar por separado en los ajustes.</p>
+<h3>Mundos, escenas, tarjetas y fragmentos de diálogo</h3>
+<p>Los <strong>Mundos</strong> de rol, las <strong>Escenas</strong>, los archivos <code>.ipishare</code> exportados, las tarjetas PNG de personajes y los <strong>Fragmentos de diálogo</strong> se crean y guardan <strong>localmente en tu dispositivo</strong>. La aplicación nunca los sube automáticamente: solo salen de tu dispositivo cuando pulsas «Compartir» y eliges un mensajero u otra aplicación (a partir de ese momento rigen las reglas de ese servicio).</p>
+<h2>Quién puede ver esas peticiones</h2>
+<p>Ipi se conecta a estas fuentes <strong>directamente desde tu dispositivo</strong>. No hay ningún servidor nuestro en medio — por lo tanto tampoco existen «registros en servidores del desarrollador». La propia fuente, como cualquier sitio web, ve los datos habituales de red: la dirección IP de tu conexión, la hora y el texto de la petición. Rigen sus propias reglas:</p>
+<div class="table-wrap"><table><thead><tr><th>Fuente</th><th>Para qué</th><th>Direcciones</th></tr></thead><tbody>
+<tr><td>Open-Meteo</td><td>clima y búsqueda de ciudades</td><td><code>api.open-meteo.com</code>, <code>geocoding-api.open-meteo.com</code>, <code>open-meteo.com</code></td></tr>
+<tr><td>MET Norway (Instituto Meteorológico de Noruega)</td><td>pronóstico de respaldo — solo cuando Open-Meteo no responde</td><td><code>api.met.no</code></td></tr>
+<tr><td>Wikimedia: Wikipedia, Wikidata</td><td>consultas de referencia e imágenes por palabra (Commons)</td><td><code>ru.wikipedia.org</code>, <code>en.wikipedia.org</code>, <code>de.wikipedia.org</code>, <code>fr.wikipedia.org</code>, <code>es.wikipedia.org</code>, <code>pt.wikipedia.org</code>, <code>api.wikimedia.org</code>, <code>query.wikidata.org</code>, <code>upload.wikimedia.org</code>, <code>commons.wikimedia.org</code></td></tr>
+<tr><td>Tipos de cambio del Banco Central de Rusia</td><td>tasas de divisas</td><td><code>www.cbr.ru</code></td></tr>
+<tr><td>CoinGecko</td><td>cotizaciones de criptomonedas</td><td><code>api.coingecko.com</code>, <code>www.coingecko.com</code></td></tr>
+<tr><td>Europe PMC</td><td>artículos científicos</td><td><code>www.ebi.ac.uk</code></td></tr>
+<tr><td>Feeds de medios (RSS/Atom)</td><td>noticias</td><td>las direcciones de los propios medios para los temas que activaste</td></tr>
+<tr><td>Telegram: interfaz de bots</td><td>tu propio bot, opcional</td><td><code>api.telegram.org</code>, <code>t.me</code></td></tr>
+<tr><td>Discord: interfaz de bots</td><td>tu propio bot, opcional; servidor oficial de la comunidad (solo si pulsas el enlace)</td><td><code>discord.com</code>, <code>discord.gg</code>, <code>gateway.discord.gg</code>, <code>cdn.discordapp.com</code>, <code>media.discordapp.net</code></td></tr>
+<tr><td>VK: interfaz de comunidades</td><td>tu propio bot de comunidad, opcional (desactivado en compilaciones de Google Play)</td><td><code>api.vk.ru</code>, <code>vk.ru</code>, <code>vk.com</code>, <code>userapi.com</code>, <code>vkuserphoto.ru</code></td></tr>
+<tr><td>Cerebro de Ipi: archivo del modelo Gemma</td><td>se descarga una sola vez</td><td><code>huggingface.co</code>, <code>hf-mirror.com</code></td></tr>
+<tr><td>Vídeos «Ipi puede» en el recorrido de funciones</td><td>se descargan al pulsar «Descargar vídeo», cada uno una vez (unos 2 MB); solo la petición del archivo llega al servidor</td><td><code>huggingface.co</code>, <code>hf-mirror.com</code></td></tr>
+<tr><td>Oído: modelos Vosk</td><td>se descargan bajo petición</td><td><code>alphacephei.com</code></td></tr>
+<tr><td>Voz: modelos sherpa-onnx</td><td>se descargan bajo petición</td><td><code>github.com</code></td></tr>
+<tr><td>La mente por clave (si la elegiste y diste consentimiento)</td><td>la conversación, el contexto, los adjuntos y la memoria (más tu descripción de imagen al pulsar «Dibujar»)</td><td><code>api.anthropic.com</code>, <code>api.openai.com</code>, <code>generativelanguage.googleapis.com</code>, <code>api.x.ai</code>, <code>api.deepseek.com</code>, <code>api.mistral.ai</code>, <code>api.groq.com</code>, <code>api.z.ai</code>, <code>oai.endpoints.kepler.ai.cloud.ovh.net</code>, <code>opencode.ai</code>, <code>api.cerebras.ai</code>, <code>integrate.api.nvidia.com</code>, <code>openrouter.ai</code>; páginas donde se obtienen claves — <code>console.anthropic.com</code>, <code>platform.claude.com</code>, <code>platform.openai.com</code>, <code>aistudio.google.com</code>, <code>console.x.ai</code>, <code>platform.deepseek.com</code>, <code>console.mistral.ai</code>, <code>console.groq.com</code>, <code>z.ai</code>, <code>endpoints.ai.cloud.ovh.net</code>, <code>cloud.cerebras.ai</code>, <code>build.nvidia.com</code></td></tr>
+<tr><td>Catálogo de metadatos y avisos de Ipi (solo lectura)</td><td>actualiza enlaces públicos de claves, listas de modelos, enlaces oficiales de la comunidad y avisos de actualización como máximo cada 12–24 h solo con internet activado; no se envían datos personales, claves, cookies ni identificadores</td><td><code>raw.githubusercontent.com</code>, <code>ernyzed-cyber.github.io</code></td></tr>
+<tr><td>Tiendas de aplicaciones (solo al pulsar «Actualizar»)</td><td>abre la página oficial de Ipi Ai en la tienda de tu compilación</td><td><code>play.google.com</code> (Google Play), <code>rustore.ru</code> / <code>www.rustore.ru</code> (RuStore)</td></tr>
+<tr><td>Herramientas MCP (si conectaste alguna)</td><td>los datos de la llamada que permitiste; con inicio de sesión en navegador, el registro de la app y el intercambio de token</td><td>preajustes — <code>mcp.context7.com</code>, <code>mcp.deepwiki.com</code>, <code>api.githubcopilot.com</code>, <code>mcp.notion.com</code>; cualquier otra — las que tú mismo ingresaste</td></tr>
+</tbody></table></div>
+<p>Sus condiciones varían y todas son abiertas: Open-Meteo es CC-BY 4.0, MET Norway es CC-BY 4.0 y NLOD 2.0, Wikimedia es CC-BY-SA y CC0 (cada imagen de Commons tiene su propia licencia y autor, e Ipi muestra ambos), CBR y Europe PMC publican datos abiertos, y los modelos de cerebro, oído y voz son Apache 2.0. Los feeds se leen bajo las reglas de sus editores, y Telegram bajo las suyas.</p>
+<h2>La red neuronal se descarga una sola vez</h2>
+<p>Para que Ipi pueda hablar, la aplicación descarga una sola vez un archivo de modelo Gemma desde Hugging Face (unos 2,6 GB o 3,6 GB, según el cerebro elegido). Después piensa <strong>sin internet</strong>. Tus palabras no se usan para entrenar ese modelo y nunca salen del dispositivo: funciona en tu teléfono igual que una calculadora.</p>
+<h2>La mente por clave — un segundo camino, y no es privado</h2>
+<p>Por defecto Ipi piensa con una red neuronal que vive en tu teléfono, y nada sale del dispositivo. Pero en los ajustes («Cerebro de Ipi» → «Dónde vive la mente») puedes elegir un segundo camino: <strong>responde una red neuronal externa por internet</strong>, usando una clave que tú mismo obtienes y pagas.</p>
+<p>Esa decisión es tuya y viene desactivada por defecto. Mientras esté desactivada, la aplicación nunca contacta esas direcciones.</p>
+<p><strong>Si la activas, no hay privacidad en este camino, y lo decimos abiertamente.</strong> Todo lo que Ipi necesita para responder se envía al servidor del proveedor elegido:</p>
+<ul>
+<li>tus mensajes y las respuestas de Ipi en esa conversación;</li>
+<li>fotos y archivos que adjuntes;</li>
+<li><strong>la memoria de Ipi sobre ti</strong> y tu tarjeta «Sobre ti»;</li>
+<li>los resúmenes del inicio de conversaciones largas;</li>
+<li>tus tareas y recordatorios, cuando Ipi responde sobre ellos.</li>
+</ul>
+<p>Nosotros seguimos sin ver nada de esto: ningún servidor nuestro participa en la ruta — el teléfono se conecta directamente con el proveedor. Pero el proveedor sí lo ve, y lo que haga con ello lo deciden <strong>sus</strong> reglas, no las nuestras. Léelas antes de activarlo: Anthropic, OpenAI, Google, xAI (Grok), DeepSeek, Mistral, Groq, Z.ai, OVHcloud, OpenCode, Cerebras, NVIDIA NIM y OpenRouter tienen sus propias políticas, que cambian con independencia de nosotros. Si ingresaste <strong>tu propia dirección</strong>, rigen las reglas de quien opere ese servidor.</p>
+<p>Dos notas adicionales sobre el <strong>grupo de múltiples claves</strong> y las <strong>claves de prueba de NVIDIA NIM</strong>:</p>
+<ul>
+<li><strong>Grupo de múltiples claves (respaldo y rotación):</strong> si activas un grupo con varios proveedores, tus peticiones (incluido el contexto, adjuntos y memoria de Ipi) se envían <strong>solo a los proveedores que habilitaste explícitamente en tu grupo</strong> con claves guardadas (ante límites de uso, errores o en modo de rotación, un turno puede ir a otro proveedor habilitado de tu grupo). Nada se envía a proveedores fuera de tu grupo, y cada proveedor añadido requiere tu confirmación expresa;</li>
+<li><strong>Aviso de registro en pruebas de NVIDIA NIM:</strong> según las condiciones de prueba gratuita / vista previa de NVIDIA NIM (<code>build.nvidia.com</code>, <code>integrate.api.nvidia.com</code>), NVIDIA puede registrar y conservar consultas y respuestas (por ejemplo, para control de seguridad y evaluación del servicio). No envíes información personal sensible usando una clave gratuita de prueba de NVIDIA NIM.</li>
+</ul>
+<p>Tres puntos más que conviene saber:</p>
+<ul>
+<li><strong>la mente por clave requiere tu confirmación expresa</strong> antes del primer uso y vive detrás del interruptor de internet (opcionalmente bloqueado con un código parental de cuatro dígitos). Con internet apagado, Ipi te lo dice con palabras y no sale a la red;</li>
+<li><strong>transferencia internacional de datos:</strong> los servidores del proveedor de IA elegido pueden encontrarse fuera de tu país; al conectar tu propia clave API aceptas la política de privacidad, condiciones y jurisdicción de ese proveedor;</li>
+<li><strong>la clave se guarda solo en tu teléfono</strong>, en un archivo separado. Nunca viaja en el archivo de exportación de ajustes, en reportes de respuestas ni en el diario; en pantalla solo se muestran sus últimos cuatro caracteres;</li>
+<li><strong>puedes volver atrás en cualquier momento</strong>, con un solo interruptor. El cerebro descargado sigue en su lugar, igual que tus conversaciones y memoria.</li>
+</ul>
+<h2>Las herramientas (MCP) son opcionales</h2>
+<p>La mente por clave puede usar <strong>herramientas</strong> — servidores externos que tú mismo conectas («Cerebro de Ipi» → «Mente por clave» → «Servidores de herramientas»): búsqueda de documentación, GitHub y otros. Ninguno está conectado por defecto, y hasta que añadas uno, Ipi nunca contacta esas direcciones.</p>
+<p>Si has conectado un servidor:</p>
+<ul>
+<li><strong>antes de cada llamada Ipi muestra una tarjeta</strong> — qué servicio, qué herramienta y qué datos se enviarán — y solo realiza la llamada cuando pulsas «Permitir» o si marcaste antes esa herramienta como «Confiar». Tanto añadir un servidor como marcar «Confiar» requieren el código de cuatro dígitos;</li>
+<li><strong>el servidor de la herramienta recibe los datos de esa llamada</strong> — exactamente lo que muestra la tarjeta — y tu clave para ese servidor, si introdujiste una. Lo que haga con ellos lo deciden <strong>sus</strong> reglas;</li>
+<li><strong>la respuesta de la herramienta va al proveedor de la mente por clave</strong>, junto con el resto de la conversación, para que Ipi pueda responder con esos datos;</li>
+<li>las herramientas funcionan <strong>solo con internet encendido</strong> y únicamente en el chat normal: los chats de rol, el libro y las llamadas no las ven;</li>
+<li><strong>las claves de servidores se guardan solo en tu dispositivo</strong>, en un archivo aparte: nunca viajan en la exportación de ajustes ni se escriben en el diario.</li>
+</ul>
+<p>Algunos servicios (como Notion) no usan clave sino <strong>inicio de sesión en el navegador</strong>. Ipi abre entonces la página de acceso del propio servicio en tu navegador — introduces allí tu usuario y contraseña e Ipi nunca los ve. Antes del primer inicio de sesión, Ipi se registra en el servicio como la app «Ipi». Tras iniciar sesión, el servicio emite un token de acceso; se guarda solo en tu dispositivo junto a las claves de servidores y tampoco viaja en exportaciones ni en el diario. «Cerrar sesión» en la página del servidor lo borra. Iniciar sesión requiere el código de cuatro dígitos.</p>
+<p>Los preajustes apuntan a <code>mcp.context7.com</code> y <code>mcp.deepwiki.com</code> (búsqueda de documentación), <code>api.githubcopilot.com</code> (GitHub) y <code>mcp.notion.com</code> (Notion). Cualquier otra dirección la introduces tú mismo — y rigen las reglas de quien administre ese servidor.</p>
+<h2>El reconocimiento de voz preciso en ordenador es opcional</h2>
+<p>En el ordenador, Ipi escucha los comandos con su propio modelo pequeño, directamente en el equipo. El «reconocimiento de voz preciso» vuelve a escuchar con un modelo mayor una frase que ya dijiste, y funciona de dos maneras a tu elección:</p>
+<ul>
+<li><strong>en ese mismo ordenador</strong> — con el programa whisper que tú mismo indicas. Ipi lo inicia sin ventanas y lo cierra junto consigo mismo; la grabación no sale del equipo;</li>
+<li><strong>por internet, con tu propia clave</strong> — en OpenRouter, Groq, OpenAI o en un servidor cuya dirección escribiste tú mismo. Entonces <strong>la grabación de la frase que dijiste a Ipi se envía a ese proveedor</strong>, y lo que ocurra con ella lo deciden <strong>sus</strong> reglas. Funciona solo con internet activado; la clave se guarda en un archivo aparte en el ordenador y no se envía a ningún otro sitio.</li>
+</ul>
+<p>En una llamada o nota de voz, solo se envía para transcripción la propia intervención — el fragmento que el modelo pequeño ya marcó como voz. El sonido ambiente entre intervenciones no va a ninguna parte. El reconocimiento de voz preciso está desactivado por defecto.</p>
+<h2>Telegram, Discord y VK son opcionales</h2>
+<p>Ipi puede responder en Telegram, Discord y VK mediante <strong>tu propio bot</strong> (en VK el bot es tu propia comunidad): tú creas el token o la clave y lo introduces tú mismo. Si lo activas, tus mensajes pasan por ese mensajero y se aplican <strong>sus</strong> reglas, no las nuestras. Si nunca lo activas, Ipi no se conecta a él en absoluto.</p>
+<p>En el ordenador puedes activar por separado el <strong>control remoto por Telegram, Discord o VK</strong>: envías una orden al bot de tu ordenador (en VK, a la comunidad de tu ordenador) e Ipi la ejecuta en el equipo; la consola Ipi Code también funciona allí. Las órdenes, respuestas y cualquier captura o archivo que pidas o envíes pasan por ese mensajero hacia tu chat con el bot. Un archivo que elijas en el control remoto del teléfono con «Enviar a Telegram», «Enviar a Discord» o «Enviar a VK» sigue el mismo camino: lo envía el ordenador, el teléfono solo lo solicita. El control remoto está desactivado por defecto y cada mensajero tiene su propio interruptor.</p>
+<h3>Invitados y chats grupales</h3>
+<p>El dueño del bot decide si permite hablar con su bot a otras personas (invitados) o en chats grupales. Por defecto los desconocidos son ignorados, y la escucha pasiva de conversación grupal no dirigida al bot está <strong>desactivada por defecto</strong> (solo se activa si el dueño la enciende expresamente y nunca recopila mensajes de usuarios no aprobados).</p>
+<p>Cuando el dueño usa una <strong>mente en la nube por clave</strong>:</p>
+<ul>
+<li><strong>consentimiento obligatorio por invitado:</strong> antes de enviar cualquier mensaje de un invitado a la IA en la nube (en privado o en grupo), el bot muestra a ese invitado exactamente qué datos se envían en cada petición (texto del mensaje, contexto reciente del chat, nombre/usuario, notas o fichas guardadas del invitado y fotos o archivos adjuntos), el proveedor y nombre del modelo y un enlace a esta política. Hasta que el invitado pulse el botón de confirmación (o envíe <code>/agree</code>), el código se niega a enviar sus mensajes a la IA en la nube; cambiar de proveedor exige nuevo consentimiento;</li>
+<li><strong>aviso de primer contacto en grupos:</strong> la primera vez que el bot responde en un grupo usando IA en la nube, publica un aviso claro con el proveedor, un enlace a esta política y los comandos siguientes;</li>
+<li><strong>comandos disponibles para cualquier participante</strong> en Telegram, Discord y VK:</li>
+<li><code>/privacy</code> — muestra qué cerebro está activo (local o proveedor y modelo en la nube), qué datos se guardan o transmiten y el enlace a esta política;</li>
+<li><code>/forget</code> — borra del dispositivo del dueño el historial de chat, notas/fichas de invitado, hechos de rol y consentimiento en la nube de ese participante;</li>
+<li><code>/report [motivo]</code> (respondiendo a un mensaje del bot) — guarda un reporte para el dueño (con proveedor/modelo) e intenta eliminar el mensaje reportado del bot.</li>
+</ul>
+<h2>Reportar una respuesta</h2>
+<p>Debajo de cada respuesta de Ipi hay un botón «reportar» — que cubre tanto errores del modelo como categorías de seguridad de IA (consejos dañinos o peligrosos, discurso de odio, contenido sexual/18+, acoso o amenazas). Al enviar un reporte, <strong>la respuesta marcada se oculta de inmediato</strong> en el chat (con opción de mostrarla localmente); el reporte se guarda <strong>en tu teléfono</strong> y no se envía a ninguna parte por sí solo.</p>
+<p>Puedes enviarlo por correo a ipi.ai.companion@gmail.com: la aplicación te muestra el correo completo palabra por palabra y abre tu app de correo con él. Pulsar «enviar» depende de ti. El correo contiene solo tu pregunta, la respuesta de Ipi, el motivo elegido, lo que hayas añadido con tus palabras, la hora, el idioma, el tamaño del cerebro, una nota indicando si la respuesta fue generada por código o por el modelo y (en respuestas en la nube) el proveedor y nombre del modelo. No incluye la memoria de Ipi, tu perfil ni los mensajes cercanos.</p>
+<p>Leemos esos correos para corregir los fallos de Ipi. Cualquier respuesta regresa a la dirección desde la que escribiste.</p>
+<h2>Diario de diagnóstico</h2>
+<p>Guardar registros de diagnóstico en disco está <strong>desactivado por defecto</strong> (Ajustes → Privacidad → «Diario de diagnóstico»). Incluso activado, nunca se escriben hechos de memoria personal, búsquedas sin filtrar, descripciones de imágenes ni transcripciones de voz — solo eventos técnicos y contadores. Usar «Olvidar todo» o apagar el interruptor borra los archivos de diagnóstico.</p>
+<h2>Permisos de Android y por qué</h2>
+<ul>
+<li><strong>Internet</strong> — todo lo de la tabla superior, y solo mientras el interruptor esté encendido;</li>
+<li><strong>Micrófono</strong> — mensajes de voz y conversación por voz. El audio se reconoce <strong>en el dispositivo</strong> y no se envía a ninguna parte;</li>
+<li><strong>Cámara</strong> — tomar una foto para adjuntarla al chat, solo cuando pulsas el botón de cámara tú mismo;</li>
+<li><strong>Calendario (lectura y escritura)</strong> — solo cuando pides a Ipi consultar tu agenda o añadir un evento al calendario de tu dispositivo;</li>
+<li><strong>No molestar (Política de notificaciones)</strong> — solo cuando activas el modo Enfoque en Cuidado;</li>
+<li><strong>Notificaciones</strong> — recordatorios, temporizadores y alarmas;</li>
+<li><strong>Alarmas exactas, trabajo en segundo plano, inicio al arrancar, bloqueo de suspensión</strong> — para que un recordatorio suene a su hora y no cuando el teléfono despierte. La app no solicita <code>REQUEST_IGNORE_BATTERY_OPTIMIZATIONS</code>, y la copia de seguridad en la nube del sistema está desactivada (<code>android:allowBackup=&quot;false&quot;</code>);</li>
+<li><strong>Fotos y archivos</strong> — solo los que tú mismo seleccionas y adjuntas mediante el selector del sistema. La app no escanea tu galería.</li>
+</ul>
+<h2>Menores</h2>
+<p>La aplicación no está dirigida a menores de 13 años y no recopila datos sobre ellos — ni sobre nadie más. Un adulto puede bloquear opcionalmente el interruptor de internet, los mensajeros, el control remoto y las herramientas tras un código parental de cuatro dígitos (Ajustes → Privacidad); con internet apagado, la búsqueda de imágenes también queda desactivada. Además, la propia aplicación impide enviar al exterior consultas con palabras para adultos en sus seis idiomas.</p>
+<p>Ipi es una red neuronal. Como cualquier red neuronal, <strong>puede equivocarse e inventar cosas</strong>. Sus respuestas no deben tomarse como consejo médico, legal ni financiero.</p>
+<h2>Cómo borrarlo todo</h2>
+<ul>
+<li>una conversación — mantenla pulsada en la lista de chats;</li>
+<li>un reporte — en la pantalla «Reportes sobre respuestas»;</li>
+<li>la memoria de Ipi y tu perfil — «Olvidar todo» en la tarjeta «Sobre ti»;</li>
+<li><strong>todo a la vez</strong> — desinstala la aplicación. Las conversaciones, la memoria y el archivo del modelo descargado desaparecen con ella. No nos queda nada tuyo, porque nada tuyo llegó nunca hasta nosotros.</li>
+</ul>
+<h2>Cambios</h2>
+<p>Si algo de lo escrito aquí cambia, cambiarán este documento y la fecha de su encabezado. Las revisiones anteriores son visibles en el historial del repositorio.</p>
+<p>Cuando Ipi envía un documento que ha creado (PDF, Word, …) en un chat privado de mensajería, una copia de ese archivo se almacena en los servidores de la plataforma según sus propias reglas. La copia local en tu dispositivo se elimina junto con el historial del bot.</p>
+    </article>
+  </main>
+  <footer>Ipi Ai · <a href="mailto:ipi.ai.companion@gmail.com">ipi.ai.companion@gmail.com</a></footer>
+</body>
+</html>
