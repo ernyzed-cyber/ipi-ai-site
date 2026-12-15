@@ -196,6 +196,75 @@ th {
   color: var(--accent);
 }
 .tile p { margin: 0; color: var(--muted); font-size: 0.93rem; }
+.beta-box {
+  margin: 20px 0 8px;
+  padding: 20px 22px;
+  border-radius: 16px;
+  background: linear-gradient(135deg, rgba(238, 139, 43, 0.14), rgba(238, 139, 43, 0.04));
+  border: 1.5px solid rgba(238, 139, 43, 0.55);
+}
+.beta-badge {
+  display: inline-block;
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  padding: 3px 10px;
+  border-radius: 999px;
+  background: #ee8b2b;
+  color: #16110b;
+  margin-bottom: 10px;
+}
+.beta-box h2 {
+  border: none;
+  margin: 0 0 8px;
+  padding: 0;
+  font-size: 1.25rem;
+}
+.beta-note {
+  margin: 0 0 14px;
+  color: var(--muted);
+  font-size: 0.93rem;
+}
+.beta-steps {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+  gap: 10px;
+}
+.beta-btn {
+  display: block;
+  text-decoration: none;
+  padding: 12px 14px;
+  border-radius: 12px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  color: var(--text);
+  font-weight: 600;
+  font-size: 0.93rem;
+  transition: transform 0.12s ease, border-color 0.12s ease;
+}
+.beta-btn:hover {
+  transform: translateY(-2px);
+  border-color: #ee8b2b;
+  color: var(--text);
+}
+.beta-btn.primary {
+  background: #ee8b2b;
+  border-color: #ee8b2b;
+  color: #16110b;
+}
+.beta-btn.primary:hover {
+  background: #f59e0b;
+  border-color: #f59e0b;
+  color: #16110b;
+}
+.beta-btn span {
+  display: block;
+  font-weight: 400;
+  font-size: 0.82rem;
+  opacity: 0.82;
+  margin-top: 2px;
+}
 footer {
   max-width: 860px;
   margin: 0 auto 40px;
@@ -214,9 +283,20 @@ footer {
   </header>
   <main>
     <article>
-      <h1>Ипи (Ipi Ai) — ИИ-компаньон для Android</h1>
-      <p><strong>Ипи (Ipi Ai)</strong> (<code>ai.ipi.ipi_ai</code>) — приватный ИИ-компаньон на телефоне: локальная модель на устройстве и облачный разум по твоему ключу, ролевые миры <code>.ipishare</code>, голос, чтение книг, забота и свои боты в мессенджерах. Статические страницы без аналитики, рекламы и cookies.</p>
-      <h2>Сообщество Ipi Ai</h2>
+      <h1>Ipi Ai — AI Companion for Android / ИИ-компаньон</h1>
+      <p><strong>Ipi Ai</strong> (<code>ai.ipi.ipi_ai</code>) — private offline &amp; BYOK AI companion for Android: on-device neural model, roleplay worlds &amp; scenes (<code>.ipishare</code>), neural voice calls, book reading aloud, daily care &amp; your own Telegram/Discord bots.<br>
+      <span style="color:var(--muted)">Приватный ИИ-компаньон на Android: локальная модель без интернета или облако по ключу, ролевые миры <code>.ipishare</code>, голос, книги вслух, забота и свои боты в Telegram/Discord. Без рекламы, трекеров и cookies.</span></p>
+      <section class="beta-box">
+        <div class="beta-badge">Google Play Closed Beta · Live</div>
+        <h2>🚀 Join Ipi Ai Beta on Android / Бета-тест в Google Play</h2>
+        <p class="beta-note">Follow the 3 steps in order — Step 1 unlocks the Google Play link! · Выполни 3 шага по порядку (шаг 1 открывает ссылку Google Play):</p>
+        <div class="beta-steps">
+          <a class="beta-btn primary" href="https://groups.google.com/g/ipi-ai-beta-testers" target="_blank" rel="noopener">1️⃣ Join Tester Group<span>Вступить в Google-группу (сначала!)</span></a>
+          <a class="beta-btn" href="https://play.google.com/apps/testing/ai.ipi.ipi_ai" target="_blank" rel="noopener">2️⃣ Become a Tester<span>Нажать «Стать тестировщиком»</span></a>
+          <a class="beta-btn" href="https://play.google.com/store/apps/details?id=ai.ipi.ipi_ai" target="_blank" rel="noopener">3️⃣ Install on Google Play<span>Скачать Ipi Ai на Android</span></a>
+        </div>
+      </section>
+      <h2>Community / Сообщество Ipi Ai</h2>
       <div class="grid">
         <a class="tile" href="https://discord.gg/XFh4pAtmhu" target="_blank" rel="noopener"><h2>🎮 Discord Ipi Ai</h2><p>International &amp; RU community, verified .ipishare roles, help &amp; ideas.</p></a>
         <a class="tile" href="https://t.me/ipiai_news" target="_blank" rel="noopener"><h2>📢 Канал @ipiai_news</h2><p>Обновления, новые функции и важные анонсы Ipi Ai.</p></a>
